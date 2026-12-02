@@ -46,6 +46,15 @@ def static_checks(manifest, texts):
         assert any(t == "meta" and a.get("name") == "robots" and
                    a.get("content") == "noindex, nofollow" for t, a in tags)
         assert Counter(t for t, _ in tags)["h1"] == 1
+        prefix = "" if code == "en" else "../"
+        icon_path = prefix + "assets/icon-512.png"
+        assert any(t == "link" and a.get("rel") == "icon" and
+                   a.get("href") == icon_path for t, a in tags), code
+        assert any(t == "link" and a.get("rel") == "apple-touch-icon" and
+                   a.get("href") == icon_path for t, a in tags), code
+        icons = [a for t, a in tags if t == "img" and a.get("class") == "app-icon"]
+        assert len(icons) == 1 and icons[0].get("src") == icon_path
+        assert icons[0].get("alt") == "", f"{code}: logo duplicates the app name"
         for landmark in ("header", "main", "footer"):
             assert Counter(t for t, _ in tags)[landmark] == 1
         assert Counter(t for t, _ in tags)["h2"] == len(SECTIONS)
@@ -173,6 +182,9 @@ def browser_checks(manifest, texts, base):
             assert page.locator("html").get_attribute("lang") == code
             assert page.locator("html").get_attribute("dir") == locale["dir"]
             assert page.locator("h1").inner_text() == texts[code]["title"]
+            assert page.locator("header .app-icon").evaluate(
+                "(image) => image.complete && image.naturalWidth > 0"), code
+            checks["loaded_brand_icons"] += 1
             assert page.locator("main section").count() == len(SECTIONS)
             assert page.locator(".draft").count() == 0
             assert page.locator("time").inner_text() == manifest["effective_date"]

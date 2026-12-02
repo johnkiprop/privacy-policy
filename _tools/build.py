@@ -72,11 +72,14 @@ def render(locale, text, manifest):
 <meta name="robots" content="noindex, nofollow">
 <title>{e(text["title"])}</title>
 <meta name="description" content="{e(text["description"])}">
+<link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/icon-512.png">
+<link rel="apple-touch-icon" href="{prefix}assets/icon-512.png">
 <link rel="stylesheet" href="{prefix}assets/policy.css">
 </head>
 <body>
 <a class="skip" href="#policy">{e(text["skip"])}</a>
 <header><div class="wrap">
+<img class="app-icon" src="{prefix}assets/icon-512.png" width="64" height="64" alt="">
 <h1>{e(text["title"])}</h1>
 <p>{e(text["effective"])}: <time dir="ltr" datetime="{manifest["effective_date"]}">{manifest["effective_date"]}</time></p>
 <details id="language-picker"><summary>{e(text["languages"])}</summary>
