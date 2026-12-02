@@ -49,6 +49,9 @@ def static_checks(manifest, texts):
         for landmark in ("header", "main", "footer"):
             assert Counter(t for t, _ in tags)[landmark] == 1
         assert Counter(t for t, _ in tags)["h2"] == len(SECTIONS)
+        assert not any("draft" in a.get("class", "").split() for _, a in tags)
+        assert texts[code]["draft"] not in page_path(code).read_text(encoding="utf-8")
+        assert "10.0.0.1/32" not in page_path(code).read_text(encoding="utf-8")
         assert not any(t in ("script", "iframe", "table") for t, _ in tags)
         current = [a for _, a in tags if a.get("aria-current") == "page"]
         assert len(current) == 1 and current[0]["lang"] == code
@@ -171,10 +174,9 @@ def browser_checks(manifest, texts, base):
             assert page.locator("html").get_attribute("dir") == locale["dir"]
             assert page.locator("h1").inner_text() == texts[code]["title"]
             assert page.locator("main section").count() == len(SECTIONS)
-            assert page.locator("main").inner_text().find(texts[code]["draft"]) >= 0
+            assert page.locator(".draft").count() == 0
             assert page.locator("time").inner_text() == manifest["effective_date"]
             assert page.locator("time").get_attribute("dir") == "ltr"
-            assert page.locator("#visibility + p bdi").get_attribute("dir") == "ltr"
             checks["no_browser_language_redirect"] += 1
 
             page.keyboard.press("Tab")

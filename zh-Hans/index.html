@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>隐私政策 — Privacy Watchdog</title>
-<meta name="description" content="Android Play 版如何在本机处理 DNS 观察记录，以及其局限、保留期限和您的选择。">
+<meta name="description" content="Privacy Watchdog 如何处理您的信息以及您可选择的隐私设置。">
 <link rel="stylesheet" href="../assets/policy.css">
 </head>
 <body>
@@ -37,10 +37,8 @@
 </ul></nav></details>
 </div></header>
 <main id="policy" class="wrap" tabindex="-1">
-<p class="draft">修订政策草案：尚待所有者审核及法律审查。译文也尚待母语使用者审核。</p>
 <nav class="contents" aria-label="政策目录"><ol>
 <li><a href="#scope">适用范围</a></li>
-<li><a href="#visibility">监测可以看到什么</a></li>
 <li><a href="#permissions">权限与通知</a></li>
 <li><a href="#storage">本机处理与记录</a></li>
 <li><a href="#retention">保留期限</a></li>
@@ -49,21 +47,18 @@
 <li><a href="#actions">搜索、复制及邮件选择</a></li>
 <li><a href="#operator">账户与开发者收集</a></li>
 <li><a href="#billing">Premium 购买与验证</a></li>
-<li><a href="#website">本政策网站</a></li>
 <li><a href="#contact">变更与联系</a></li>
 </ol></nav>
-<section aria-labelledby="scope"><h2 id="scope">适用范围</h2><p>本政策仅适用于 Android 的 Privacy Watchdog Play 版，不描述实验性 Gold 版本或 iOS 版本。本应用提供本机观察结果和由用户决定的 DNS 控制，不提供匿名性或防黑客保护。</p></section>
-<section aria-labelledby="visibility"><h2 id="visibility">监测可以看到什么</h2><p>本地 VPN 仅将 <bdi dir="ltr">10.0.0.1/32</bdi> 路由到 DNS 代理。它观察 DNS／域名请求，而非全部流量或应用的总字节量。加密 DNS、连接内容和 IPv6 流量通常不在可见范围内。域名请求或公司匹配并不能证明发生跟踪或个人数据已被传送。DNS 控制可能遗漏活动，也可能导致服务中断。</p></section>
-<section aria-labelledby="permissions"><h2 id="permissions">权限与通知</h2><p>Android 的 VPN 授权使监测得以运行。Android 提供的应用／UID 信息有助于识别来源；归属可能未知或由多个应用共享。可选的使用情况访问权限有助于识别已确认的非前台观察记录，但并非跟踪器已触发的证据。没有该权限也能监测。通知在本机生成，不通过云端推送。 升级提醒为可选功能，默认关闭。同意后先等待一周，再根据记录到活动的额外应用数量提醒，每周最多两次。可在 Apps 或 Android 通知设置中关闭；Premium 会停止这些提醒。提醒设置和时间保留在手机上。</p></section>
-<section aria-labelledby="storage"><h2 id="storage">本机处理与记录</h2><p>报告和问题在设备上处理。应用私有存储保存观察到的域名、可用的应用／UID 归属、时间、DNS 请求大小、匹配结果、屏幕状态证据、摘要、备注、选择及操作历史。DNS 大小不是应用总流量的测量值。这个仅监测 DNS 的工具不检查连接内容。</p></section>
-<section aria-labelledby="retention"><h2 id="retention">保留期限</h2><p>清理在打开应用时及监测期间执行，不会在应用不活动时持续执行。原始 DNS 观察记录的期限为 30 天，精简主机历史为 180 天，操作日志为 90 天。单独的连接测量记录期限为 24 小时，上限为 20,000 行。采样尝试的期限为 30 天，但每个应用的最近一次尝试会保留。公司／应用摘要、备注及已保存的选择会保留，直到按相应方式清除或重置。</p></section>
-<section aria-labelledby="deletion"><h2 id="deletion">清除历史与重置</h2><p>清除活动历史会删除记录／学习到的历史、备注及当前问题历史，但保留阻止选择和忽略选择；未完成的测试会恢复先前选择。重置全部还会删除已保存的规则和忽略选择。这些功能不承诺重置每项 Android 权限或偏好。通过 Android 设置 → 应用 → Privacy Watchdog → 存储 → 清除数据，或卸载应用，可删除应用私有数据。清单中已禁用备份；数据提取规则将应用根目录数据排除在云备份及设备迁移之外。</p></section>
-<section aria-labelledby="network"><h2 id="network">哪些信息会离开手机</h2><p>获准的 DNS 查询会发送至上游解析器，通常使用网络提供的解析器；不可用时使用备用解析器。其他应用仍会照常联系其自身服务。本机处理报告不意味着没有任何信息离开手机。我们不提供转发全部流量的远程 VPN 中继。</p></section>
+<section aria-labelledby="scope"><h2 id="scope">适用范围</h2><p>本隐私政策说明 Privacy Watchdog 如何处理您的信息以及您拥有的选择。</p></section>
+<section aria-labelledby="permissions"><h2 id="permissions">权限与通知</h2><p>开始监测时，Android 会请求 VPN 权限，并在支持的版本中请求通知权限。可选的使用情况访问权限帮助识别未显示在屏幕上的应用活动；不授予此权限也可进行监测。互联网和网络访问用于监测和购买验证。持续通知会提示监测正在运行。其他通知包括面向 Premium 用户的每周报告，以及面向免费用户的可选 Premium 提醒。升级提醒默认关闭，依据已记录的应用活动，每周最多两次。请在 Android 设置中管理通知，在 Apps 中管理升级提醒。</p></section>
+<section aria-labelledby="storage"><h2 id="storage">本机处理与记录</h2><p>为提供监测和报告，应用在您的设备上处理观察到的域名、关联应用信息、活动时间和摘要、问题、笔记、屏蔽选择及操作历史。经您许可，还会使用应用使用情况信息。监测记录域名请求，不读取通信内容，也可能无法记录全部活动。我们不接收您的监测记录。应用数据不包含在 Android 云备份或设备转移中。</p></section>
+<section aria-labelledby="retention"><h2 id="retention">保留期限</h2><p>详细域名活动的保留窗口为30天，域名历史为180天，操作历史为90天。摘要、笔记和部分旧活动记录会保留到您清除历史；保存的选择会保留到重置。清理在打开应用或监测运行时执行，因此应用不活动时可能仍保留已过期的记录。</p></section>
+<section aria-labelledby="deletion"><h2 id="deletion">清除历史与重置</h2><p>清除活动历史会删除记录的历史、笔记和当前问题历史，但保留屏蔽选择和已忽略的提醒。重置所有内容还会删除保存的规则和忽略选择。若要删除应用的全部私有数据，请使用 Android 设置 → 应用 → Privacy Watchdog → 存储 → 清除数据，或卸载应用。Android 权限需在设备设置中另行管理。</p></section>
+<section aria-labelledby="network"><h2 id="network">哪些信息会离开手机</h2><p>域名请求会发送给 DNS 提供商，以解析网站和服务地址。其他应用仍会联系各自的服务。打开外部链接或本政策页面时，网站及其托管提供商会接收您的 IP 地址等标准请求信息。可选的购买验证也使用下述在线服务。</p></section>
 <section aria-labelledby="actions"><h2 id="actions">搜索、复制及邮件选择</h2><p>只有在您确认浏览器搜索后，选定的主域名才会通过浏览器发送至 DuckDuckGo；其政策及浏览器政策适用。复制会将选定地址放入操作系统剪贴板，并受 Android 剪贴板访问规则约束。向我们发邮件会通过您的邮件提供商将您选择的消息发送给我们；请勿包含敏感的流量详情。反馈邮件可能预填应用／Android 版本以及设备制造商／型号；请在发送前检查。联系公司的操作会打开您的邮件应用或该公司的隐私页面。Google Play 按其政策处理可选的评分／评论。</p></section>
 <section aria-labelledby="operator"><h2 id="operator">账户与开发者收集</h2><p>没有 Watchdog 账号或开发者使用分析。我们不接收或出售监测记录。可选购买验证单独处理。您选择通过电子邮件或其他外部服务发送的信息按其各自政策处理。</p></section>
-<section aria-labelledby="billing"><h2 id="billing">Premium 购买与验证</h2><p>当前分发版本尚未启用 Premium 付款。启用后由 Google Play 处理付款；我们不接收银行卡资料。购买令牌和 Play Integrity 令牌经 HTTPS 发送至我们的验证服务及 Google，用于检查应用、许可、应用/设备完整性和订阅状态/到期时间。监测历史、应用列表、域名、问题和笔记不会用于此验证。我们的服务代码不会持久保存这些令牌。手机上的私有访问缓存不含购买令牌，最长有效 24 小时、不超过已验证的到期时间，并在手机重启后失效。请在 Google Play 中管理或取消订阅；清除历史或卸载不会取消订阅。启用付款前，我们将在此说明验证服务托管方及其网络元数据/日志保留期限。</p></section>
-<section aria-labelledby="website"><h2 id="website">本政策网站</h2><p>此静态网站使用 GitHub Pages。打开网站会向托管提供商发送普通浏览器请求信息，例如 IP 地址和请求头；GitHub 的隐私政策适用于其处理。这与应用的本机处理是分开的。我们不承诺托管日志的保留期限。页面不加载第三方脚本、字体、分析或翻译服务。语言由您手动选择，不会根据 IP、位置或浏览器语言重定向。</p></section>
-<section aria-labelledby="contact"><h2 id="contact">变更与联系</h2><p>修订将发布在此地址，并更新生效日期。如有政策问题，请使用下方的邮件链接。本草案及其译文尚待审核；任何语言均未被赋予自动的法律优先地位。</p></section>
+<section aria-labelledby="billing"><h2 id="billing">Premium 购买与验证</h2><p>如果您购买 Premium，Google Play 会依据其隐私政策处理付款；我们不接收银行卡资料。我们的验证服务和 Google 会处理购买信息、订阅状态及应用/设备完整性信息，以确认访问权限。验证使用加密连接，并向处理验证的服务披露您的 IP 地址。不包含监测记录、应用列表、问题或笔记。我们的服务不会永久保存购买或完整性令牌。请在 Google Play 中管理或取消订阅；清除历史或卸载应用不会取消订阅。</p></section>
+<section aria-labelledby="contact"><h2 id="contact">变更与联系</h2><p>修订将发布在此地址，并更新生效日期。如有政策问题，请使用下方的邮件链接。</p></section>
 </main>
 <footer><div class="wrap">
 <a class="email" href="mailto:admin@maonoautonomous.com">向政策联系人发送电子邮件: <bdi dir="ltr">admin@maonoautonomous.com</bdi></a>

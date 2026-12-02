@@ -7,6 +7,20 @@
   "updates": [
     {
       "verified_on": "2026-12-02",
+      "site_head_before_update": "5ead949",
+      "scope": "Owner requested plain-language policy text for Privacy Watchdog without edition exclusions, unfinished-work notes or implementation details. Updated all 18 locales. Removed standalone monitoring-visibility and website-implementation sections; preserved domain-observation scope, relevant website/network disclosures, data categories, retention/deletion, actual permissions, notification choices and purchase-data handling in the remaining sections. Removed the public draft banner. Review status remains in source metadata; noindex remains.",
+      "publication": "Owner approved committing, pushing and publishing this simplified policy on 2026-12-02. This is the pre-commit record; verify the resulting remote commit and live custom-domain pages before claiming delivery. Preserve CNAME and noindex. Approval does not enable checkout or establish legal/native-speaker review.",
+      "validation": "After whole-policy simplification, python _tools\\build.py and python _tools\\test_site.py passed: 18 locales, 180 policy sections, 540 local links, 72 resize/reflow cases and zero external requests. Draft banners and routing details are absent. Automated checks are not legal or native-speaker review.",
+      "limits": [
+        "This is a presentation/copy correction, not proof of completed legal/native-speaker review or enabled checkout.",
+        "The policy conditionally describes optional purchase processing and discloses verification network metadata without inventing a host or retention period.",
+        "Checked the actual Android manifest permissions and notification implementation. Android VPN/notification prompts occur when used, not necessarily at installation; Usage Access is optional. Public copy must not imply all permissions are granted at install time.",
+        "Google Play User Data policy checked on 2026-12-02: https://support.google.com/googleplay/android-developer/answer/10144311?hl=en . It requires comprehensive data-use, recipients, security, retention/deletion and contact disclosures, not implementation-specific headings. This is not a jurisdiction-specific legal compliance determination.",
+        "Before production billing, identify the actual verification hosting provider and review/disclose network-metadata and log retention. Do not treat removal of public setup notes as completion of that launch gate."
+      ]
+    },
+    {
+      "verified_on": "2026-12-02",
       "source_head": "d026ad67bb69efb4a09ef0821aaa8981b41610cd",
       "site_head_before_update": "36a6b6802095655249ba3dad35abb9e55e7ab68c",
       "publication": "Owner approved publishing this billing/reminder policy update. Preserve draft/native-speaker/legal-review notices, noindex and the existing GitHub Pages custom domain. Source publication does not enable checkout or deploy the billing service.",

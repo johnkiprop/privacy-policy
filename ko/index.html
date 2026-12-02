@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>개인정보 처리방침 — Privacy Watchdog</title>
-<meta name="description" content="Android Play 버전의 기기 내 DNS 관찰 처리, 한계, 보관 기간 및 사용자 선택에 관한 안내입니다.">
+<meta name="description" content="Privacy Watchdog의 정보 처리 방식과 이용할 수 있는 개인정보 선택 사항.">
 <link rel="stylesheet" href="../assets/policy.css">
 </head>
 <body>
@@ -37,10 +37,8 @@
 </ul></nav></details>
 </div></header>
 <main id="policy" class="wrap" tabindex="-1">
-<p class="draft">개정 정책 초안: 소유자 검토와 법률 검토가 필요합니다. 번역도 원어민 검토를 기다리고 있습니다.</p>
 <nav class="contents" aria-label="정책 목차"><ol>
 <li><a href="#scope">적용 범위</a></li>
-<li><a href="#visibility">모니터링이 볼 수 있는 내용</a></li>
 <li><a href="#permissions">권한 및 알림</a></li>
 <li><a href="#storage">로컬 처리 및 기록</a></li>
 <li><a href="#retention">보관 기간</a></li>
@@ -49,21 +47,18 @@
 <li><a href="#actions">검색, 복사 및 이메일 선택</a></li>
 <li><a href="#operator">계정 및 개발자 수집</a></li>
 <li><a href="#billing">Premium 구매 및 검증</a></li>
-<li><a href="#website">이 정책 웹사이트</a></li>
 <li><a href="#contact">변경 및 문의</a></li>
 </ol></nav>
-<section aria-labelledby="scope"><h2 id="scope">적용 범위</h2><p>이 정책은 Android용 Privacy Watchdog의 Play 버전에만 적용됩니다. 실험적 Gold 버전이나 iOS 버전을 설명하지 않습니다. 앱은 로컬 관찰 결과와 사용자가 결정하는 DNS 제어를 제공하며, 익명성이나 해커로부터의 보호를 제공하지 않습니다.</p></section>
-<section aria-labelledby="visibility"><h2 id="visibility">모니터링이 볼 수 있는 내용</h2><p>로컬 VPN은 <bdi dir="ltr">10.0.0.1/32</bdi>만 DNS 프록시로 라우팅합니다. DNS/도메인 요청을 관찰하며, 모든 트래픽이나 앱의 총 바이트 용량을 측정하지 않습니다. 암호화된 DNS, 연결 내용, IPv6 트래픽은 일반적으로 가시 범위 밖입니다. 도메인 요청이나 회사 일치는 추적이나 개인정보 전송을 입증하지 않습니다. DNS 제어는 일부 활동을 놓칠 수 있고 서비스를 중단시킬 수 있습니다.</p></section>
-<section aria-labelledby="permissions"><h2 id="permissions">권한 및 알림</h2><p>Android VPN 동의로 모니터링이 활성화됩니다. Android에서 제공하는 앱/UID 정보는 출처를 식별하는 데 도움이 되지만, 출처를 알 수 없거나 여러 앱이 공유할 수 있습니다. 선택 사항인 사용 정보 접근 권한은 앱이 화면 전면에 없었던 것으로 확인된 관찰을 식별하는 데 도움이 되며, 추적기가 작동했다는 증거가 아닙니다. 이 권한 없이도 모니터링됩니다. 알림은 클라우드 푸시가 아니라 기기에서 생성됩니다. 업그레이드 알림은 선택 사항이며 기본적으로 꺼져 있습니다. 동의 후 일주일을 기다리고, 활동이 기록된 추가 앱 수를 사용해 주 최대 2회 알립니다. Apps 또는 Android 알림 설정에서 끌 수 있으며 Premium은 알림을 중단합니다. 설정과 시간은 휴대전화에 저장됩니다.</p></section>
-<section aria-labelledby="storage"><h2 id="storage">로컬 처리 및 기록</h2><p>보고서와 질문은 기기에서 처리됩니다. 앱 전용 저장소에는 관찰된 도메인, 이용 가능한 앱/UID 출처, 시간, DNS 요청 크기, 일치 결과, 화면 상태 근거, 요약, 메모, 선택 및 작업 기록이 저장됩니다. DNS 크기는 앱 전체 트래픽의 측정값이 아닙니다. DNS 전용 모니터는 연결 내용을 검사하지 않습니다.</p></section>
-<section aria-labelledby="retention"><h2 id="retention">보관 기간</h2><p>정리는 앱을 열 때와 모니터링 중에 실행되며, 앱이 비활성인 동안 계속 실행되지 않습니다. 원시 DNS 관찰은 30일, 간략한 호스트 기록은 180일, 작업 로그는 90일 기간이 적용됩니다. 별도 연결 측정 기록은 24시간이며 최대 20,000행입니다. 샘플링 시도는 30일이지만 앱별 최신 시도는 유지됩니다. 회사/앱 요약, 메모 및 저장된 선택은 해당 삭제 또는 초기화 전까지 유지됩니다.</p></section>
-<section aria-labelledby="deletion"><h2 id="deletion">기록 삭제 및 초기화</h2><p>활동 기록 삭제는 기록/학습된 내역, 메모, 현재 질문 기록을 제거하지만 차단 선택과 알림 무시 선택은 유지합니다. 완료되지 않은 테스트는 이전 선택을 복원합니다. 모두 초기화하면 저장된 규칙과 무시 선택도 제거됩니다. 이 기능은 모든 Android 권한이나 환경설정을 초기화한다고 약속하지 않습니다. Android 설정 → 앱 → Privacy Watchdog → 저장공간 → 데이터 삭제 또는 앱 제거로 앱 전용 데이터가 삭제됩니다. 매니페스트에서 백업을 비활성화했으며, 추출 규칙은 앱 루트 데이터를 클라우드 백업과 기기 전송에서 제외합니다.</p></section>
-<section aria-labelledby="network"><h2 id="network">휴대전화 밖으로 전송되는 내용</h2><p>허용된 DNS 질의는 일반적으로 네트워크가 제공하는 업스트림 리졸버로 전송되며, 이용할 수 없으면 대체 리졸버를 사용합니다. 다른 앱은 계속 각자의 서비스에 정상적으로 연결합니다. 보고서의 로컬 처리가 휴대전화에서 아무것도 전송되지 않는다는 뜻은 아닙니다. 모든 트래픽을 위한 원격 VPN 릴레이는 제공하지 않습니다.</p></section>
+<section aria-labelledby="scope"><h2 id="scope">적용 범위</h2><p>이 개인정보 처리방침은 Privacy Watchdog가 정보를 처리하는 방식과 사용자의 선택 사항을 설명합니다.</p></section>
+<section aria-labelledby="permissions"><h2 id="permissions">권한 및 알림</h2><p>모니터링을 시작하면 Android가 VPN 권한을 요청하며, 지원되는 버전에서는 알림 권한도 요청합니다. 선택적인 사용 정보 접근은 화면에 표시되지 않는 앱의 활동을 파악하는 데 도움이 되며, 허용하지 않아도 모니터링은 작동합니다. 인터넷 및 네트워크 접근은 모니터링과 구매 검증에 사용됩니다. 지속적인 알림은 모니터링 실행 상태를 표시합니다. 그 밖에 Premium 고객을 위한 주간 보고서와 무료 고객을 위한 선택적 Premium 안내 알림이 있습니다. 업그레이드 알림은 기본적으로 꺼져 있고 기록된 앱 활동을 사용하며 주 2회로 제한됩니다. 알림은 Android 설정에서, 업그레이드 알림은 Apps에서 관리하세요.</p></section>
+<section aria-labelledby="storage"><h2 id="storage">로컬 처리 및 기록</h2><p>모니터링과 보고서를 위해 앱은 관찰된 도메인, 관련 앱 정보, 활동 시간 및 요약, 질문, 메모, 차단 선택과 작업 기록을 기기에서 처리합니다. 허용하면 앱 사용 정보도 이용합니다. 모니터링은 통신 내용이 아닌 도메인 요청을 기록하며 모든 활동을 포착하지 못할 수 있습니다. 당사는 모니터링 기록을 받지 않습니다. 앱 데이터는 Android 클라우드 백업과 기기 전송에서 제외됩니다.</p></section>
+<section aria-labelledby="retention"><h2 id="retention">보관 기간</h2><p>상세 도메인 활동의 보관 기간은 30일, 도메인 기록은 180일, 작업 기록은 90일입니다. 요약, 메모와 일부 오래된 활동 기록은 기록을 지울 때까지, 저장된 선택은 초기화할 때까지 유지됩니다. 정리는 앱을 열거나 모니터링이 실행될 때 이루어지므로 앱이 비활성 상태이면 만료된 기록이 남을 수 있습니다.</p></section>
+<section aria-labelledby="deletion"><h2 id="deletion">기록 삭제 및 초기화</h2><p>활동 기록 지우기는 기록, 메모와 현재 질문 기록을 삭제하지만 차단 선택과 해제한 알림은 유지합니다. 모두 초기화하면 저장된 규칙과 해제 선택도 삭제합니다. 앱의 모든 비공개 데이터를 제거하려면 Android 설정 → 앱 → Privacy Watchdog → 저장공간 → 데이터 지우기를 사용하거나 앱을 제거하세요. Android 권한은 기기 설정에서 별도로 관리합니다.</p></section>
+<section aria-labelledby="network"><h2 id="network">휴대전화 밖으로 전송되는 내용</h2><p>도메인 요청은 웹사이트와 서비스 주소를 확인하기 위해 DNS 제공업체에 전송됩니다. 다른 앱은 계속 각자의 서비스에 연결합니다. 외부 링크나 이 정책 페이지를 열면 IP 주소 같은 일반 요청 정보가 웹사이트와 호스팅 제공업체에 전달됩니다. 선택적인 구매 검증도 아래에 설명한 온라인 서비스를 사용합니다.</p></section>
 <section aria-labelledby="actions"><h2 id="actions">검색, 복사 및 이메일 선택</h2><p>브라우저 검색을 확인한 후에만 선택한 주 도메인이 브라우저를 통해 DuckDuckGo로 전송되며, 해당 서비스와 브라우저의 정책이 적용됩니다. 복사는 선택한 주소를 운영체제 클립보드에 넣으며 Android의 클립보드 접근 규칙을 따릅니다. 이메일을 보내면 선택한 메시지가 메일 제공업체를 거쳐 저희에게 전송됩니다. 민감한 트래픽 세부정보는 포함하지 마세요. 피드백 이메일에는 앱/Android 버전과 기기 제조업체/모델이 미리 입력될 수 있으므로 보내기 전에 확인하세요. 회사 연락 작업은 메일 앱이나 해당 회사의 개인정보 페이지를 엽니다. Google Play는 자체 정책에 따라 선택적인 평점/리뷰를 처리합니다.</p></section>
 <section aria-labelledby="operator"><h2 id="operator">계정 및 개발자 수집</h2><p>Watchdog 계정이나 개발자의 사용 분석은 없습니다. 관찰 기록을 받거나 판매하지 않습니다. 선택적인 구매 검증은 별도로 처리합니다. 이메일이나 외부 서비스로 직접 보내는 정보에는 해당 서비스의 정책이 적용됩니다.</p></section>
-<section aria-labelledby="billing"><h2 id="billing">Premium 구매 및 검증</h2><p>현재 배포된 빌드에서는 Premium 결제가 활성화되지 않았습니다. 활성화되면 Google Play가 결제를 처리하며 카드 정보는 받지 않습니다. 구매 및 Play Integrity 토큰은 HTTPS로 당사의 검증 서비스와 Google에 전송되어 앱, 라이선스, 앱/기기 무결성, 구독 상태/만료를 확인합니다. 관찰 기록, 앱 목록, 도메인, 질문, 메모는 전송하지 않습니다. 당사의 서비스 코드는 토큰을 영구 저장하지 않습니다. 휴대전화의 비공개 접근 캐시에는 구매 토큰이 없고, 확인된 만료를 넘지 않는 최대 24시간만 유효하며 휴대전화 재시작 후 무효화됩니다. Google Play에서 관리하거나 취소하세요. 기록 삭제나 앱 제거로 구독이 취소되지는 않습니다. 결제 활성화 전에 검증 호스팅 업체와 네트워크 메타데이터/로그 보관 기간을 여기에 공개하겠습니다.</p></section>
-<section aria-labelledby="website"><h2 id="website">이 정책 웹사이트</h2><p>이 정적 사이트는 GitHub Pages를 사용합니다. 사이트를 열면 IP 주소 및 요청 헤더 등 일반 브라우저 요청 정보가 호스팅 제공업체에 전송되며, 해당 처리에는 GitHub 개인정보 처리방침이 적용됩니다. 이는 앱의 로컬 처리와 별개입니다. 호스팅 로그의 보관 기간은 약속하지 않습니다. 페이지는 제3자 스크립트, 글꼴, 분석 또는 번역 서비스를 불러오지 않습니다. 언어는 직접 선택하며 IP, 위치, 브라우저 언어에 따른 리디렉션이 없습니다.</p></section>
-<section aria-labelledby="contact"><h2 id="contact">변경 및 문의</h2><p>개정 사항은 시행일을 갱신하여 이 주소에 게시합니다. 정책 문의는 아래 이메일 링크를 이용해 주세요. 이 초안과 번역은 검토 대기 중이며 어떤 언어에도 자동적인 법적 우선권을 부여하지 않습니다.</p></section>
+<section aria-labelledby="billing"><h2 id="billing">Premium 구매 및 검증</h2><p>Premium을 구매하면 Google Play가 자체 개인정보 처리방침에 따라 결제를 처리하며 당사는 카드 정보를 받지 않습니다. 당사의 검증 서비스와 Google은 접근 권한 확인을 위해 구매 정보, 구독 상태와 앱/기기 무결성 정보를 처리합니다. 검증에는 암호화된 연결을 사용하며 처리 서비스에 IP 주소가 공개됩니다. 모니터링 기록, 앱 목록, 질문과 메모는 포함하지 않습니다. 당사의 서비스는 구매 또는 무결성 토큰을 영구 보관하지 않습니다. Google Play에서 구독을 관리하거나 취소하세요. 기록을 지우거나 앱을 제거해도 구독은 취소되지 않습니다.</p></section>
+<section aria-labelledby="contact"><h2 id="contact">변경 및 문의</h2><p>개정 사항은 시행일을 갱신하여 이 주소에 게시합니다. 정책 문의는 아래 이메일 링크를 이용해 주세요.</p></section>
 </main>
 <footer><div class="wrap">
 <a class="email" href="mailto:admin@maonoautonomous.com">정책 담당자에게 이메일 보내기: <bdi dir="ltr">admin@maonoautonomous.com</bdi></a>

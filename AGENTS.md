@@ -17,6 +17,10 @@ Only edit this repository. Android source in the sibling PrivacyWatchdog reposit
 
 All 18 locales, including revised English, are drafts awaiting owner/legal review. Non-English text is machine-assisted translation awaiting native-speaker review; no professional review has been performed. English is not assigned legal precedence. Review the meaning of every section, especially retention, external disclosures and deletion.
 
+Keep review status and release/deployment tasks in source metadata and internal evidence, not in customer-facing policy text. The owner requested this separation on 2026-12-02. Removing public workflow notes does not mean legal or translation review is complete. Describe optional purchase processing conditionally without claiming that checkout is currently enabled.
+
+Use the app name in public policy copy, not edition exclusions or development status. Explain data categories, purposes, recipients, retention, permissions and user choices in plain language. Keep routing, database/cache design and verification mechanics in internal evidence. Do not remove material data-use disclosures when simplifying wording.
+
 All generated pages deliberately have `noindex, nofollow` pending review. This is a crawler request, not access control. Do not remove it or publish, commit or push without owner approval. Do not claim that a local output is deployed.
 
 The policy covers only the current Android Play implementation, not experimental Gold or iOS. Check source again before release; `_tools/policy-evidence.json` records the source snapshot and limitations. Do not infer app behavior from old policy text or generic data-model comments.

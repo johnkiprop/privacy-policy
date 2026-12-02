@@ -4,7 +4,7 @@
     "policy": "draft; owner and legal review pending for all locales, including English",
     "translations": "machine-assisted drafts; native-speaker and legal review pending; no professional translation review",
     "legal_precedence": "not assigned",
-    "publication": "Owner authorized publication of the billing and reminder update on 2026-12-02. Retain noindex and draft review notices. Publication approval is not legal/native-speaker approval. Checkout remains disabled; verification hosting and retention must be disclosed before it is enabled."
+    "publication": "Owner authorized committing, pushing and publishing the simplified customer-facing policy in all 18 locales on 2026-12-02. Keep noindex. Review status belongs in internal metadata, not public workflow notices. Publication approval and removal of those notices are not legal/native-speaker approval. Checkout remains disabled; verification hosting and retention must be reviewed and disclosed before it is enabled."
   },
   "locales": [
     {"code": "en", "name": "English", "dir": "ltr"},

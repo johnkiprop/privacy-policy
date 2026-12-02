@@ -9,8 +9,8 @@ SOURCE = ROOT / "_locales"
 EMAIL = "admin@maonoautonomous.com"
 EXPECTED = ("en", "sw", "es", "fr", "de", "pt", "ar", "hi", "zh-Hans",
             "zh-Hant", "bn", "ur", "id", "ru", "ja", "ko", "tr", "vi")
-SECTIONS = ("scope", "visibility", "permissions", "storage", "retention", "deletion",
-            "network", "actions", "operator", "billing", "website", "contact")
+SECTIONS = ("scope", "permissions", "storage", "retention", "deletion",
+            "network", "actions", "operator", "billing", "contact")
 FIELDS = {"title", "description", "skip", "languages", "effective", "contact",
           "contents", "draft", "sections"}
 
@@ -59,7 +59,7 @@ def render(locale, text, manifest):
                          for key, pair in text["sections"].items())
     sections = []
     for key, pair in text["sections"].items():
-        body = e(pair[1]).replace("10.0.0.1/32", '<bdi dir="ltr">10.0.0.1/32</bdi>')
+        body = e(pair[1])
         sections.append(f'<section aria-labelledby="{key}"><h2 id="{key}">{e(pair[0])}</h2>'
                         f'<p>{body}</p></section>')
     sections = "\n".join(sections)
@@ -85,7 +85,6 @@ def render(locale, text, manifest):
 </ul></nav></details>
 </div></header>
 <main id="policy" class="wrap" tabindex="-1">
-<p class="draft">{e(text["draft"])}</p>
 <nav class="contents" aria-label="{e(text["contents"])}"><ol>
 {contents}
 </ol></nav>
