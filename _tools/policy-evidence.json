@@ -2,8 +2,56 @@
   "verified_on": "2026-11-04",
   "source_repository": "C:\\playbox\\PrivacyWatchdog",
   "source_head": "a32f59c3fcc0a95827fcff0a1739fa20c1d86a0d",
-  "method": "Read current working-tree source only. No device, traffic or private evidence was accessed. HEAD identifies the baseline, not a guarantee of a clean working tree.",
+  "method": "Original 2026-11-04 baseline references below are historical. The later billing/reminder update has its own source snapshot and references in updates. No device, traffic or private evidence was accessed.",
   "scope": "Current Android Play implementation only; no experimental Gold or iOS parity inferred.",
+  "updates": [
+    {
+      "verified_on": "2026-12-02",
+      "source_head": "d026ad67bb69efb4a09ef0821aaa8981b41610cd",
+      "site_head_before_update": "36a6b6802095655249ba3dad35abb9e55e7ab68c",
+      "publication": "Owner approved publishing this billing/reminder policy update. Preserve draft/native-speaker/legal-review notices, noindex and the existing GitHub Pages custom domain. Source publication does not enable checkout or deploy the billing service.",
+      "references": [
+        {
+          "claim": "Checkout remains disabled by placeholder product, plan, integrity project and verification endpoint settings; refresh does not connect while unconfigured.",
+          "paths": [
+            "app/build.gradle.kts:81-92",
+            "app/src/play/java/com/privacywatchdog/billing/BillingProvider.kt:65-73",
+            "app/src/play/java/com/privacywatchdog/billing/BillingProvider.kt:106-108"
+          ]
+        },
+        {
+          "claim": "Configured verification sends purchaseToken and integrityToken over HTTPS; the backend uses Google APIs to check licensing, app/device integrity, subscription state/expiry and acknowledge eligible purchases. Monitoring records are not accepted as verification inputs.",
+          "paths": [
+            "app/src/play/java/com/privacywatchdog/billing/BillingProvider.kt:244-279",
+            "billing-server/server.py:34-110",
+            "billing-server/server.py:145-189"
+          ]
+        },
+        {
+          "claim": "Verified access cache contains boot/monotonic timing rather than purchase tokens, is bounded by verified expiry and 24 hours, and is invalid after reboot. The supplied backend has no persistent token store; actual deployment/host retention is not configured or verified.",
+          "paths": [
+            "app/src/main/java/com/privacywatchdog/billing/PremiumAccess.kt:49-96",
+            "billing-server/server.py:145-189",
+            "app/src/main/java/com/privacywatchdog/ui/PremiumCard.kt:102-112"
+          ]
+        },
+        {
+          "claim": "Upgrade reminders are opt-in, delayed seven days and spaced at least 3.5 days apart; use additional named-app counts; respect notification controls; and are suppressed for Premium. Preference and timing values are local.",
+          "paths": [
+            "app/src/main/java/com/privacywatchdog/alerts/PremiumReminder.kt:6-35",
+            "app/src/main/java/com/privacywatchdog/alerts/AlertNotifier.kt:87-131",
+            "app/src/main/java/com/privacywatchdog/capture/WatchdogVpnService.kt:369-384",
+            "app/src/main/java/com/privacywatchdog/ui/PremiumReminderPreference.kt:27-55"
+          ]
+        }
+      ],
+      "limits": [
+        "Verification hosting provider, network metadata/log retention and production deployment are not yet established. The policy must identify these before checkout is enabled.",
+        "A debug-only Premium bypass is not a verified purchase and does not prove production billing.",
+        "Policy publication approval is not legal or native-speaker review. All 18 locales retain their existing review notices."
+      ]
+    }
+  ],
   "references": [
     {
       "claim": "DNS-only route, IPv6 bypass, DNS request capture; stored bytes are DNS request size, not app traffic volume.",
@@ -90,10 +138,10 @@
     }
   ],
   "limits": [
-    "No subscriptions, app accounts or developer analytics backend were verified. Do not invent billing or account processing.",
+    "The original baseline had no verified subscription implementation. The later updates entry supersedes that billing limitation; do not infer an active hosted service from source code alone.",
     "Source inspection is not a network audit, release-binary attestation or screen-reader evaluation.",
     "GitHub Pages is an external host: browser requests and host processing are distinct from app-local processing. No hosting retention assurances are made.",
     "All policy text awaits owner/legal review; all non-English translations also await native-speaker review. No legal precedence is assigned.",
-    "No commit, push or deployment was performed."
+    "The original baseline inspection did not commit, push or deploy. Current publication must be verified against the live custom-domain pages."
   ]
 }

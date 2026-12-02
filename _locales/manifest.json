@@ -1,10 +1,10 @@
 {
-  "effective_date": "2026-11-04",
+  "effective_date": "2026-12-02",
   "review": {
     "policy": "draft; owner and legal review pending for all locales, including English",
     "translations": "machine-assisted drafts; native-speaker and legal review pending; no professional translation review",
     "legal_precedence": "not assigned",
-    "publication": "Owner authorized publication of this snapshot on 2026-11-04. Retain noindex and draft review notices. This authorization is not proof of deployment or legal/native-speaker approval."
+    "publication": "Owner authorized publication of the billing and reminder update on 2026-12-02. Retain noindex and draft review notices. Publication approval is not legal/native-speaker approval. Checkout remains disabled; verification hosting and retention must be disclosed before it is enabled."
   },
   "locales": [
     {"code": "en", "name": "English", "dir": "ltr"},

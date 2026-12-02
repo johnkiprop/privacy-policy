@@ -172,7 +172,7 @@ def browser_checks(manifest, texts, base):
             assert page.locator("h1").inner_text() == texts[code]["title"]
             assert page.locator("main section").count() == len(SECTIONS)
             assert page.locator("main").inner_text().find(texts[code]["draft"]) >= 0
-            assert page.locator("time").inner_text() == "2026-11-04"
+            assert page.locator("time").inner_text() == manifest["effective_date"]
             assert page.locator("time").get_attribute("dir") == "ltr"
             assert page.locator("#visibility + p bdi").get_attribute("dir") == "ltr"
             checks["no_browser_language_redirect"] += 1
@@ -256,7 +256,7 @@ def browser_checks(manifest, texts, base):
                 tree = session.send("Accessibility.getFullAXTree")
                 roles = Counter(node.get("role", {}).get("value") for node in tree["nodes"])
                 assert roles["main"] == 1 and roles["banner"] == 1 and roles["contentinfo"] == 1
-                assert roles["heading"] == 12
+                assert roles["heading"] == len(SECTIONS) + 1
                 assert roles["navigation"] >= 1
                 (ARTIFACTS / "en-accessibility-tree.json").write_text(
                     json.dumps(tree, ensure_ascii=False, indent=2), encoding="utf-8")

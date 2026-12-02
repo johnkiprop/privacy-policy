@@ -10,7 +10,7 @@ EMAIL = "admin@maonoautonomous.com"
 EXPECTED = ("en", "sw", "es", "fr", "de", "pt", "ar", "hi", "zh-Hans",
             "zh-Hant", "bn", "ur", "id", "ru", "ja", "ko", "tr", "vi")
 SECTIONS = ("scope", "visibility", "permissions", "storage", "retention", "deletion",
-            "network", "actions", "operator", "website", "contact")
+            "network", "actions", "operator", "billing", "website", "contact")
 FIELDS = {"title", "description", "skip", "languages", "effective", "contact",
           "contents", "draft", "sections"}
 
